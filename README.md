@@ -35,7 +35,15 @@
 - 🛠️ **技术栈**：Java · TypeScript · Python
 - 🌱 **当前状态**：持续打磨高质量 Minecraft 插件与服务端生态工具
 - 📍 来自中国
+**QQ 交流群**
 
+| 群类型 | 群号 |
+|--------|------|
+| 中转站 | `578463616` |
+| 我的世界 |  `764970620` |
+| 技术交流 | `572990845` |
+
+---
 ---
 
 ### 🛠️ Tech Stack
@@ -137,15 +145,7 @@
   </a>
 </p>
 
-**QQ 交流群**
 
-| 群类型 | 群号 |
-|--------|------|
-| 中转站 | `578463616` |
-| 我的世界 |  `764970620` |
-| 技术交流 | `572990845` |
-
----
 
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=addxiaoyi&style=for-the-badge&color=62B47A" alt="Profile views" />
